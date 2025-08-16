@@ -1,0 +1,15 @@
+Django
+djangorestframework
+django-cors-headers
+django-channels
+channels-redis
+psycopg2-binary
+python-gedcom
+Pillow
+reportlab
+django-filter
+python-decouple
+djoser
+djangorestframework-simplejwt
+redis
+celery
